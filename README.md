@@ -1,4 +1,3 @@
-# Calculadora-geometrica.py
 print("""
     =====================================
         BIENVENIDO A LA CALCULADORA
@@ -21,10 +20,10 @@ print("""
     10. Salir
     """)
 
-    opcion = int(input("Ingrese la figura que desea calcular: "))
+opcion = int(input("Ingrese la figura que desea calcular: "))
 
     # ---------------- TRIANGULO ----------------
-    if opcion == 1:
+if opcion == 1:
 
         print("""
         TRIANGULO
@@ -51,7 +50,7 @@ print("""
             print("Opcion incorrecta")
 
     # ---------------- RECTANGULO ----------------
-    elif opcion == 2:
+elif opcion == 2:
 
         print("""
         RECTANGULO
@@ -59,15 +58,15 @@ print("""
         2. Perimetro
         """)
 
-        opt = int(input("Seleccione una opcion: "))
+        opr = int(input("Seleccione una opcion: "))
 
-        if opt == 1:
+        if opr == 1:
             base = float(input("Ingrese la base: "))
             altura = float(input("Ingrese la altura: "))
             area = base * altura
             print("El area del rectangulo es:", area)
 
-        elif opt == 2:
+        elif opr == 2:
             base = float(input("Ingrese la base: "))
             altura = float(input("Ingrese la altura: "))
             perimetro = 2 * (base + altura)
@@ -77,7 +76,7 @@ print("""
             print("Opcion incorrecta")
 
     # ---------------- HEXAGONO ----------------
-    elif opcion == 3:
+elif opcion == 3:
 
         print("""
         HEXAGONO
@@ -85,16 +84,16 @@ print("""
         2. Perimetro
         """)
 
-        opt = int(input("Seleccione una opcion: "))
+        oph = int(input("Seleccione una opcion: "))
 
-        if opt == 1:
+        if oph == 1:
             lado = float(input("Ingrese el lado: "))
             apotema = float(input("Ingrese la apotema: "))
             perimetro = lado * 6
             area = (perimetro * apotema) / 2
             print("El area del hexagono es:", area)
 
-        elif opt == 2:
+        elif oph == 2:
             lado = float(input("Ingrese el lado: "))
             perimetro = lado * 6
             print("El perimetro del hexagono es:", perimetro)
@@ -103,7 +102,7 @@ print("""
             print("Opcion incorrecta")
 
     # ---------------- ROMBO ----------------
-    elif opcion == 4:
+elif opcion == 4:
 
         print("""
         ROMBO
@@ -111,15 +110,15 @@ print("""
         2. Perimetro
         """)
 
-        opt = int(input("Seleccione una opcion: "))
+        opr = int(input("Seleccione una opcion: "))
 
-        if opt == 1:
+        if opr == 1:
             D = float(input("Ingrese diagonal mayor: "))
             d = float(input("Ingrese diagonal menor: "))
             area = (D * d) / 2
             print("El area del rombo es:", area)
 
-        elif opt == 2:
+        elif opr == 2:
             lado = float(input("Ingrese el lado: "))
             perimetro = lado * 4
             print("El perimetro del rombo es:", perimetro)
@@ -128,16 +127,16 @@ print("""
             print("Opcion incorrecta")
 
     # ---------------- CILINDRO ----------------
-    elif opcion == 5:
+elif opcion == 5:
 
         print("""
         CILINDRO
         1. Volumen
         """)
 
-        opt = int(input("Seleccione una opcion: "))
+        opc = int(input("Seleccione una opcion: "))
 
-        if opt == 1:
+        if opc == 1:
             radio = float(input("Ingrese el radio: "))
             altura = float(input("Ingrese la altura: "))
             pi = 3.1416
@@ -148,16 +147,16 @@ print("""
             print("Opcion incorrecta")
 
     # ---------------- ESFERA ----------------
-    elif opcion == 6:
+elif opcion == 6:
 
         print("""
         ESFERA
         1. Volumen
         """)
 
-        opt = int(input("Seleccione una opcion: "))
+        ope = int(input("Seleccione una opcion: "))
 
-        if opt == 1:
+        if ope == 1:
             radio = float(input("Ingrese el radio: "))
             pi = 3.1416
             volumen = (4 * pi * radio**3) / 3
@@ -167,16 +166,16 @@ print("""
             print("Opcion incorrecta")
 
     # ---------------- CONO ----------------
-    elif opcion == 7:
+elif opcion == 7:
 
         print("""
         CONO
         1. Volumen
         """)
 
-        opt = int(input("Seleccione una opcion: "))
+        opc = int(input("Seleccione una opcion: "))
 
-        if opt == 1:
+        if opc == 1:
             radio = float(input("Ingrese el radio: "))
             altura = float(input("Ingrese la altura: "))
             pi = 3.1416
@@ -187,7 +186,7 @@ print("""
             print("Opcion incorrecta")
 
     # ---------------- PIRAMIDE ----------------
-    elif opcion == 8:
+elif opcion == 8:
 
         print("""
         PIRAMIDE
@@ -206,7 +205,7 @@ print("""
             print("Opcion incorrecta")
 
     # ---------------- TRIANGULO RECTANGULO ----------------
-    elif opcion == 9:
+elif opcion == 9:
 
         print("""
         TRIANGULO RECTANGULO
@@ -218,16 +217,15 @@ print("""
         if opt == 1:
             a = float(input("Ingrese el cateto A: "))
             b = float(input("Ingrese el cateto B: "))
-            hipotenusa = (a*2 + b2) * 0.5
+            hipotenusa = (a**2+b**2) ** 0.5
             print("La hipotenusa es:", hipotenusa)
 
         else:
             print("Opcion incorrecta")
 
     # ---------------- SALIR ----------------
-    elif opcion == 10:
+elif opcion == 10:
         print("Gracias por usar la calculadora geometrica")
-        break
 
-    else:
+else:
         print("Opcion invalida, intente nuevamente")
